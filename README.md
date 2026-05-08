@@ -64,7 +64,7 @@ Developers can already see metrics like cycle time, lead time, and bug rate. The
 
 ```bash
 git clone https://github.com/yourusername/dev-dashboard.git
-cd devperformance-mvp
+cd dev-dashboard
 ```
 
 ### 2. Start the backend
